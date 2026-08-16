@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+opencv-python-headless
+Pillow
+rapidfuzz
+requests
+plotly
+altair
+faker
